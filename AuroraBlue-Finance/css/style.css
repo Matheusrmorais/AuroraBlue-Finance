@@ -1,0 +1,47 @@
+body{
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+:root{
+    --azul-principal: #00245D;
+    --verde-principal: #2DD4BF;
+    --ligt: #F3F3F3;
+}
+
+input{
+    outline: none;
+}
+
+.left-panel {
+    position: relative;
+}
+
+.left-panel::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    right:  -70px;
+    width:  140px;
+    height: 100%;
+    background: var(--ligt);
+    border-radius: 50%;
+    z-index: 0;
+}
+
+
+.right-panel {
+    position: relative;
+}
+
+.right-panel::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -70px;
+    width: 140px;
+    height: 100%;
+    background: var(--ligt);
+    border-radius: 50%;
+    z-index: 5;
+}
